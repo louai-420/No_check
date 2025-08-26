@@ -1,0 +1,60 @@
+Diapositive 1 : Titre
+
+Titre : Comparaison MongoDB (NoSQL) vs SQL
+Sous-titre : Différences et fonctionnalités clés
+Contenu visuel :
+
+Icône Base de données
+
+Deux colonnes pour SQL et MongoDB (vide pour l’instant, à remplir dans la suite)
+
+Diapositive 2 : SQL (Bases de données relationnelles)
+
+Qu’est-ce que SQL ?
+
+Structured Query Language
+
+Base de données relationnelle (RDBMS)
+
+Stockage des données : Tables (lignes et colonnes)
+
+Schéma fixe : structure stricte
+
+Exemples : MySQL, PostgreSQL, Oracle
+
+Points forts :
+
+Transactions fiables (ACID)
+
+Requêtes complexes et relations multiples
+
+Visuel suggéré : Table avec lignes et colonnes, icône “relation”
+
+Diapositive 3 : MongoDB (Bases de données NoSQL)
+
+Qu’est-ce que MongoDB ?
+
+NoSQL = Not only SQL
+
+Base de données non relationnelle
+
+Stockage des données : Documents JSON/BSON
+
+Schéma flexible : documents variables
+
+Points forts :
+
+Grande scalabilité horizontale
+
+Adapté aux données semi-structurées ou volumineuses
+
+Rapide pour les lectures/écritures
+
+
+Caractéristique	SQL	MongoDB
+Type	Relationnelle	Non relationnelle (Document)
+Schéma	Fixe	Flexible
+Scalabilité	Verticale	Horizontale
+Transactions	ACID	Support limité (multi-documents)
+Requêtes	SQL standard	Requêtes orientées document
+Cas d’usage	Applications avec relations complexes	Big Data, applications web, stockage rapide de documents
